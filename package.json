@@ -1,0 +1,53 @@
+{
+  "$schema": "https://www.raycast.com/schema/extension.json",
+  "name": "localsend-text-bridge",
+  "title": "Quick Local Send",
+  "description": "Send text via LocalSend to a target device.",
+  "icon": "localsend-logo.png",
+  "author": "robin",
+  "categories": [
+    "Communication"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "send",
+      "title": "Send Via LocalSend",
+      "description": "Send selected files, text, or clipboard content to a LocalSend device",
+      "mode": "no-view",
+      "icon": "localsend-logo.png",
+      "preferences": [
+        {
+          "name": "ipAddress",
+          "description": "The IP address of your target LocalSend device",
+          "type": "textfield",
+          "required": true,
+          "title": "Target Device IP"
+        }
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.86.0",
+    "@raycast/utils": "^1.17.0",
+    "mime-types": "^3.0.2",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/mime-types": "^3.0.1",
+    "@types/node": "20.8.10",
+    "@types/node-fetch": "^2.6.13",
+    "@types/react": "18.3.3",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
