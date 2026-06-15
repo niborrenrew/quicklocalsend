@@ -1,10 +1,10 @@
 {
   "$schema": "https://www.raycast.com/schema/extension.json",
-  "name": "localsend-text-bridge",
+  "name": "quick-local-send",
   "title": "Quick Local Send",
   "description": "Send text via LocalSend to a target device.",
   "icon": "localsend-logo.png",
-  "author": "robin",
+  "author": "niborrenrew",
   "categories": [
     "Communication"
   ],
